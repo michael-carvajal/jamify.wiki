@@ -7,6 +7,7 @@
    * Sticky container on left to hold profile navigation links
    * Container that holds top 10 songsheets
    * Category links to search by genre or decade
+
 ![](https://i.imgur.com/E6EgmhY.png)
 
 
@@ -17,6 +18,7 @@
    * Lists the title, description and date updated of user's setlist
    * click on plus icon to add song to playlist
    * Click on Create Playlist button to create playlist
+
 ![](https://i.imgur.com/K8bJtYT.png)
 
 ### View Setlists
@@ -24,6 +26,7 @@
    * click on plus icon to add song to playlist
    * Button to delete and edit setlist
    * Click on Create Playlist button to create playlist
+
 ![](https://i.imgur.com/muShoCa.png)
 
 
@@ -34,6 +37,7 @@
    * Text area to input comment
    * Display comments of users with username and its likes
    * Display highest rated first
+
 ![](https://i.imgur.com/7m3JnJd.png)
 
 ### Create a new Songsheet
@@ -42,12 +46,14 @@
    * Button to add a new artist
    * left hand menu will continue to be user menu
    * Will not be able to save progress and return to complete yet
+
 ![](https://i.imgur.com/6ue3j1D.png)
 
 ### View Songsheet
    * Will display author, date updated/uploaded, songsheet content
    * Comments will display at bottom of the page
    * Will have button to transpose song
+
 ![](https://i.imgur.com/vKTHgbc.png)
 
 
