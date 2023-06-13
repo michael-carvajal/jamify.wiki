@@ -29,10 +29,11 @@
    * Display liked demos and setlists
    * User can leave a rating for a Songsheet
 
-5. AWS S3 Integration
-   * Uploading and storage of images for songsheets and user profiles.
-   * Uploading and storage of audio files for demos.
-   * Retrieval and display of images and audio files in the application.
+5. Comments/Ratings
+   * Logged in user can leave a comment and a rating on a songsheet
+   * Any user can view comments
+   * User can edit or delete comment and rating if they are the author
+   * Comments can be liked by logged in users
 
 ## Bonus Features
 
@@ -51,3 +52,7 @@
    * Explore or discover page where users can find popular users or trending content.
    * Option to customize privacy settings to control who can follow them or view their profile.
 
+3. AWS S3 Integration
+   * Uploading and storage of images for songsheets and user profiles.
+   * Uploading and storage of audio files for demos.
+   * Retrieval and display of images and audio files in the application.
