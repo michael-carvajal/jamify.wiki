@@ -23,10 +23,11 @@
    * Viewing individual setlists with associated songsheets.
    * Adding and removing songsheets from setlists.
 
-4. Search Functionality
-   * Search bar for users to search for songsheets, setlists, other users.
-   * Display search results based on user queries.
-   * Filtering options for refining search results (e.g., by song title, artist, or user).
+4. User likes
+   * Logged in User is able to like Setlists and demos.
+   * User can unlike setlist and demo
+   * Display liked demos and setlists
+   * User can leave a rating for a Songsheet
 
 5. AWS S3 Integration
    * Uploading and storage of images for songsheets and user profiles.
