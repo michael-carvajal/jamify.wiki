@@ -72,9 +72,7 @@
 | id           | integer   | not null, primary key            |
 | setlist_id   | integer   | not null, foreign key            |
 | demo_id      | integer   | not null, foreign key            |
-| user_id      |
-
- integer   | not null, foreign key            |
+| user_id      |integer   | not null, foreign key            |
 | created_at   | datetime  | not null                         |
 | updated_at   | datetime  | not null                         |
 
